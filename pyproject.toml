@@ -1,0 +1,19 @@
+[project]
+name = "toutiao"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiomysql>=0.3.2",
+    "bcrypt==3.2.2",
+    "cryptography>=48.0.0",
+    "fastapi>=0.136.1",
+    "passlib[bcrypt]==1.7.4",
+    "sqlalchemy[asyncio]>=2.0.49",
+    "uvicorn>=0.47.0",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
